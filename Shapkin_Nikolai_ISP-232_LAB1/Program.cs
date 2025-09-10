@@ -13,6 +13,11 @@
             Console.WriteLine($"Ваша любимая цифра {shislo}");
             Console.WriteLine($"Значение числа пи {Pi}");
             Console.WriteLine($"Ваша любимая буква алфавита {bykva}");
+            //Задание 2
+            Console.WriteLine("I");
+            Console.WriteLine("need");
+            Console.WriteLine("more");
+            Console.WriteLine("power!");
         }
     }
 }
