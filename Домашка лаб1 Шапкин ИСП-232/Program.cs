@@ -13,6 +13,16 @@
             Console.WriteLine($"Разность {a - b}");
             Console.WriteLine($"Произведение {a * b}");
             Console.WriteLine($"Частное {a / b}");
+            //Задание 2
+            Console.Write("Введите ваше имя: ");
+            string name2 = Console.ReadLine();
+            Console.Write("Введите ваш возраст: ");
+            int age2 = int.Parse(Console.ReadLine());
+            Console.Write("Введите ваш любимый язык программирования: ");
+            string lang2 = Console.ReadLine();
+            Console.WriteLine($"Привет, {name2}!");
+            Console.WriteLine($"Тебе {age2} лет");
+            Console.WriteLine($"Твой любимый язык программирования — {lang2}. ");
         }
     }
 }
