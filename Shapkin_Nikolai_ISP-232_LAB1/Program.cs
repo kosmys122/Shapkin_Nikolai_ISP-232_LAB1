@@ -18,6 +18,9 @@
             Console.WriteLine("need");
             Console.WriteLine("more");
             Console.WriteLine("power!");
+            //Задание 3
+            var a = '"';
+            Console.WriteLine(a + "Hello There" + a);
         }
     }
 }
