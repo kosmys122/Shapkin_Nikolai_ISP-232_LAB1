@@ -32,6 +32,13 @@
             int mouse = int.Parse(Console.ReadLine());
             int itog = ((mon + sys + klava + mouse) * 3);
             Console.WriteLine(itog);
+            //Задание 5
+            Console.Write("a= ");
+            int a5 = int.Parse(Console.ReadLine());
+            Console.Write("b= ");
+            int b5 = int.Parse(Console.ReadLine());
+            int otv = (3 * ((a5 + b5) * (a5 + b5) * (a5 + b5)) + 275 * b5 * b5 - 127 * a5 - 41);
+            Console.WriteLine(otv);
         }
     }
 }
