@@ -48,6 +48,14 @@
             Console.WriteLine($"{q}Привет {name6}{q}");
             Console.WriteLine($"{q}Сейчас тебе {age6} лет.{q}");
             Console.WriteLine($"{q}В следующем году тебе будет {age6 + 1}.{q}");
+            //Задание 7
+            Console.Write("Введите ваше имя: ");
+            string name7 = Console.ReadLine();
+            Console.Write("Введите ваш возраст: ");
+            int age7 = int.Parse(Console.ReadLine());
+            Console.Write("Введите ваш город: ");
+            string siti7 = Console.ReadLine();
+            Console.WriteLine($"Привет, {name7}! Тебе {age7} лет и ты живёшь в городе {siti7}.");
         }
     }
 }
