@@ -56,6 +56,10 @@
             Console.Write("Введите ваш город: ");
             string siti7 = Console.ReadLine();
             Console.WriteLine($"Привет, {name7}! Тебе {age7} лет и ты живёшь в городе {siti7}.");
+            //Задание 8
+            Console.Write("Введите температуру в градусах Цельсия: ");
+            double temp = double.Parse(Console.ReadLine());
+            Console.WriteLine((temp * 9 / 5) + 32);
         }
     }
 }
