@@ -33,6 +33,32 @@
             int c3 = int.Parse(Console.ReadLine());
             int fun = a3 * x3 * x3 + b3 * x3 + c3;
             Console.WriteLine(fun);
+            //Задание 4
+            Console.Write("Введите ваше имя: ");
+            string name4 = Console.ReadLine();
+            Console.Write("Введите ваш возраст: ");
+            int age4 = int.Parse(Console.ReadLine());
+            Console.Write("Введите ваш город: ");
+            string siti4 = Console.ReadLine();
+            Console.Write("Введите ваше любимое число: ");
+            int shislo4 = int.Parse(Console.ReadLine());
+            Console.Write("Введите температуру в цельсиях: ");
+            double temp4 = double.Parse(Console.ReadLine());
+            Console.WriteLine();
+            Console.WriteLine("=== ПЕРСОНАЛЬНЫЙ ПРОФИЛЬ ===");
+            Console.WriteLine();
+            Console.WriteLine($"Привет, {name4}!");
+            Console.WriteLine($"Тебе {age4} лет.");
+            Console.WriteLine($"В следующем году тебе будет {age4 + 1}.");
+            Console.WriteLine();
+            Console.WriteLine($"Ты живёшь в городе {siti4}.");
+            Console.WriteLine($"Твоё любимое лисло: {shislo4} (в квадрате: {shislo4 * shislo4})");
+            Console.WriteLine();
+            Console.WriteLine("Температура за окном:");
+            Console.WriteLine($"- В Цельсиях: {temp4}C");
+            Console.WriteLine($"- В Фаренгейтах: {(temp4 * 9 / 5) + 32}F");
+            Console.WriteLine();
+            Console.WriteLine("=== КОНЕЦ ПРОФИЛЯ ===");
         }
     }
 }
