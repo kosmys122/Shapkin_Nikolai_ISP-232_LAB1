@@ -39,6 +39,15 @@
             int b5 = int.Parse(Console.ReadLine());
             int otv = (3 * ((a5 + b5) * (a5 + b5) * (a5 + b5)) + 275 * b5 * b5 - 127 * a5 - 41);
             Console.WriteLine(otv);
+            //Задание 6
+            Console.Write("Введите ваше имя: ");
+            string name6 = Console.ReadLine();
+            Console.Write("Введите ваш возраст: ");
+            int age6 = int.Parse(Console.ReadLine());
+            char q = '"';
+            Console.WriteLine($"{q}Привет {name6}{q}");
+            Console.WriteLine($"{q}Сейчас тебе {age6} лет.{q}");
+            Console.WriteLine($"{q}В следующем году тебе будет {age6 + 1}.{q}");
         }
     }
 }
