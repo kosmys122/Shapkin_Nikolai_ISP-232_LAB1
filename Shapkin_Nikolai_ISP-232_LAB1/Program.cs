@@ -21,6 +21,17 @@
             //Задание 3
             var a = '"';
             Console.WriteLine(a + "Hello There" + a);
+            //Задание 4
+            Console.Write("Стоимость монитора:");
+            int mon = int.Parse(Console.ReadLine());
+            Console.Write("Стоимость системного блока:");
+            int sys = int.Parse(Console.ReadLine());
+            Console.Write("Стоимость клавиатуры:");
+            int klava = int.Parse(Console.ReadLine());
+            Console.Write("Стоимость мыши:");
+            int mouse = int.Parse(Console.ReadLine());
+            int itog = ((mon + sys + klava + mouse) * 3);
+            Console.WriteLine(itog);
         }
     }
 }
