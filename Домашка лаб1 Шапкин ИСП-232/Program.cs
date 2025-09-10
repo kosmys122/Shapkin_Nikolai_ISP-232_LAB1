@@ -23,6 +23,16 @@
             Console.WriteLine($"Привет, {name2}!");
             Console.WriteLine($"Тебе {age2} лет");
             Console.WriteLine($"Твой любимый язык программирования — {lang2}. ");
+            //Задание 3
+            int x3 = 5;
+            Console.Write("Число а= ");
+            int a3 = int.Parse(Console.ReadLine());
+            Console.Write("Число b= ");
+            int b3 = int.Parse(Console.ReadLine());
+            Console.Write("Число c= ");
+            int c3 = int.Parse(Console.ReadLine());
+            int fun = a3 * x3 * x3 + b3 * x3 + c3;
+            Console.WriteLine(fun);
         }
     }
 }
